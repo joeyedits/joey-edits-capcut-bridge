@@ -262,4 +262,5 @@ matter if you extend the schema:
 ## License
 
 MIT — see [LICENSE](LICENSE).
-## Credits Joey Edits’ CapCut Bridge is based on [mcp-cut by drhema](https://github.com/drhema/mcp-cut). This version adds draft-name checks and removes the permanent draft deletion tool.
+## Credits 
+Joey Edits’ CapCut Bridge is based on [mcp-cut by drhema](https://github.com/drhema/mcp-cut). This version adds draft-name checks and removes the permanent draft deletion tool.
